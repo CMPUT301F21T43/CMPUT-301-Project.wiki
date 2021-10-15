@@ -9,6 +9,7 @@ Welcome to the CMPUT301F21T43 wiki!
 | Kourosh Kehtari | kehtari |
 | Marcus Bengert | mbengert |
 | Simon Chen | mingyi |
+| Kyle Bricker | kbricker |
 
 ### Project Deliverables
 ***
