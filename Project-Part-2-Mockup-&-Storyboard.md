@@ -1,3 +1,8 @@
+[CMPUT301 - Group 43 Figma Link](https://www.figma.com/file/lXZaUwWwOfVgqqt5EbjCKh/CMPUT301-Group-43-Prototype?node-id=4456%3A23789)
+
+Note: The Mockup & Storyboard were created using Figma. There you can find further comments and labelling of UI elements and transitions.
+
+
 ## Mockup Walkthrough
 
 Note: Both the video and the gif step through the app in the same order as the User Stories are presented on the eClass page.
@@ -12,6 +17,8 @@ GIF:
 ![Storyboard](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/Storyboard.png)
 
 ![Storyboard Flows](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/StoryboardFlows.png)
+
+![Storyboard Labelled](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/StoryboardLabels.png)
 
 ## Mockup Comments & Requirements
 
