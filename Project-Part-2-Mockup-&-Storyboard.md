@@ -59,79 +59,65 @@ GIF:
 
 ***
 
+#### Habit Events
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/HabitEvents.png" width="250"/>
 
-#### Comment 
-US 02.01.01
-As a doer, I want to denote a habit event when I have done a habit as planned.
+* **US 02.01.01** As a doer, I want to denote a habit event when I have done a habit as planned.
 
-#### Comment 
-US 02.06.01
-As a doer, I want to delete a habit event of mine.
+* **US 02.06.01** As a doer, I want to delete a habit event of mine.
 
 ***
 
+#### Edit Habit Events
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/EditHabitEvents.png" width="250"/>
 
-#### Comment 
-US 02.02.01
-As a doer, I want a habit event to have an optional comment of up to 20 characters.
+* **US 02.02.01** As a doer, I want a habit event to have an optional comment of up to 20 characters.
 
-#### Comment 
-US 02.03.01
-As a doer, I want a habit event to have an optional photograph to record what happened.
+* **US 02.03.01** As a doer, I want a habit event to have an optional photograph to record what happened.
 
-#### Comment
-US 02.05.01
-As a doer, I want to edit the details of a habit event of mine.
+* **US 02.05.01** As a doer, I want to edit the details of a habit event of mine.
 
 ***
 
+#### Edit Map
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/EditMap.png" width="250"/>
 
-#### Comment 
-US 06.01.01
-As a doer, I want to a habit event to have an optional location to record where it happened.
+* **US 06.01.01** As a doer, I want to a habit event to have an optional location to record where it happened.
 
 ***
 
+#### View Habit Events
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/ViewHabitEvents.png" width="250"/>
 
-#### Comment 
-US 02.04.01
-As a doer, I want to view a given habit event and all its available details.
+* **US 02.04.01** As a doer, I want to view a given habit event and all its available details.
 
 ***
 
+#### Profile
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/Profile.png" width="250"/>
 
-#### Comment 
-US 03.01.01
-As a doer, I want to be uniquely identifiable in the system.
+* **US 03.01.01** As a doer, I want to be uniquely identifiable in the system.
 
 ***
 
+#### View Friend's Profile
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/ViewFriendsProfile.png" width="250"/>
 
-#### Comment 
-US 05.03.01
-As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
+* **US 05.03.01** As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
 
 ***
 
+#### Follow Authorization
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/FollowAuthorization.png" width="250"/>
 
-#### Comment 
-US 05.02.01
-As a doer, I want to grant or deny another doer permission to follow all my habits.
+* **US 05.02.01** As a doer, I want to grant or deny another doer permission to follow all my habits.
 
 ***
 
+#### Add Friends
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/AddFriends.png" width="250"/>
 
-#### Comment 
-US 05.01.01
-As a doer, I want to ask another doer to follow all their habits.
+* **US 05.01.01** As a doer, I want to ask another doer to follow all their habits.
 
 ***
 
