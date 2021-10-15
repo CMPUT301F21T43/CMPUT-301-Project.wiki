@@ -1,0 +1,14 @@
+Welcome to the CMPUT301F21T43 wiki!
+
+### Members
+
+***
+| Name | CCID |
+|------|------|
+| Martin Rudolf | mrudolf |
+| Kourosh Kehtari | kehtari |
+
+### Project Deliverables
+***
+#### Project Part 2 -- Preparation
+* [Deliverable 2 - User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F21T43/CMPUT301F21T43/wiki/Project-Part-2-Mockup-&-Storyboard)
