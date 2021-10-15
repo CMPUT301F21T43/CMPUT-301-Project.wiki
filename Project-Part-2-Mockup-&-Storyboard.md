@@ -1,4 +1,19 @@
-# Mockup Comments & Requirements
+## Mockup Walkthrough
+
+Note: Both the video and gif step through the app in the same order as the User Stories are presented on the eClass page.
+
+[Mockup Walkthrough video](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/64ba40152aa09836c9b61f982adc4240bcb2ede6/Project%20part%202%20UI%20design/PrototypePP2Walkthrough.wmv) ("Download" or "View raw" to view this video) 
+
+GIF: 
+
+![PP2 Mockup](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/7868bde74daa82130888fd82065c8e0e27068fed/Project%20part%202%20UI%20design/PrototypePP2.gif)
+
+## Storyboard & Flows
+![Storyboard](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/Storyboard.png)
+
+![Storyboard Flows](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/StoryboardFlows.png)
+
+## Mockup Comments & Requirements
 
 
 #### All Habits
