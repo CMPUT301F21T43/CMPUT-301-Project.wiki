@@ -1,6 +1,6 @@
 ## Mockup Walkthrough
 
-Note: Both the video and gif step through the app in the same order as the User Stories are presented on the eClass page.
+Note: Both the video and the gif step through the app in the same order as the User Stories are presented on the eClass page.
 
 [Mockup Walkthrough video](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/64ba40152aa09836c9b61f982adc4240bcb2ede6/Project%20part%202%20UI%20design/PrototypePP2Walkthrough.wmv) ("Download" or "View raw" to view this video) 
 
@@ -31,3 +31,27 @@ GIF:
  * **US 01.06.01** As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.
 
 ***
+
+#### Delete Habit
+![Delete Habit](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/DeleteHabit.png)
+
+* **US 01.05.01** As a doer, I want to delete a habit of mine.
+
+***
+
+#### Habit Details
+![Habit Details](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/HabitDetails.png)
+* **US 01.03.01** As a doer, I want to view a given habit and its details.
+
+***
+
+#### Edit Habit Details
+![Edit Habit Details](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/EditHabitDetails.png)
+
+* **US 01.04.01** As a doer, I want to edit the details of a habit of mine.
+
+***
+
+#### Today's Habits
+![Today's Habits](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/TodayHabits.png)
+* **US 01.07.01** As a doer, I want to see what habits I need to do today.
