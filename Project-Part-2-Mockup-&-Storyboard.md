@@ -1,3 +1,5 @@
+This deliverable was completed by Kourosh Kehtari and Martin Rudolf.
+
 [CMPUT301 - Group 43 Figma Link](https://www.figma.com/file/lXZaUwWwOfVgqqt5EbjCKh/CMPUT301-Group-43-Prototype?node-id=4456%3A23789)
 
 Note: The Mockup & Storyboard were created using Figma. There you can find further comments and labelling of UI elements and transitions.
