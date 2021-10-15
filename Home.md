@@ -8,6 +8,7 @@ Welcome to the CMPUT301F21T43 wiki!
 | Martin Rudolf | mrudolf |
 | Kourosh Kehtari | kehtari |
 | Marcus Bengert | mbengert |
+| Simon Chen | mingyi |
 
 ### Project Deliverables
 ***
