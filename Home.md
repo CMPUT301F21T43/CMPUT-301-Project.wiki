@@ -10,6 +10,7 @@ Welcome to the CMPUT301F21T43 wiki!
 | Marcus Bengert | mbengert |
 | Simon Chen | mingyi |
 | Kyle Bricker | kbricker |
+| Ragur Krishnan | ragur |
 
 ### Project Deliverables
 ***
