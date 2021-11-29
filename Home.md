@@ -1,3 +1,5 @@
+![](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/CMPUT301Project/app/src/main/logo-playstore.png)
+
 ## Welcome to the Habitude project wiki! 
 This is our submission for the Project component of the Fall 2021 CMPUT301 course. We are group 43.
 
