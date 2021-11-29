@@ -34,6 +34,7 @@ This is our submission for the Project component of the Fall 2021 CMPUT301 cours
 * Using the JUnit testing framework for Java, our Model classes have near 100% statement coverage with no failed tests. This validate and provides confidence in this design.
 ##### Object-Oriented Design
 ***
+*[OOP Analysis](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/OOP%20Analysis)
 * Using a UML diagram and CRC cards, we model the entities, their attributes and the relationships between them all. In these documentations, we include details on key attributes and methods. Note that our backend employs the NoSQL database, Firestore. So since key constraints are not met, they are not necessarily highlighted in the UML diagram or CRC cards.
 ##### Product Backlog
 ***
