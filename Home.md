@@ -42,10 +42,12 @@ This is our submission for the Project component of the Fall 2021 CMPUT301 cours
 * With the ability to navigate through the wireframe, we were able to first test potential implementations before realizing them in our app.
 ##### Sprint Planning and Reviews
 ***
-* Covered in weekly meeting minutes, found in [Meeting Minutes](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/doc/MeetingMinutes), we assign roles and work to individuals. 
+* [Meeting Minutes](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/doc/MeetingMinutes)
+* Covered in weekly meeting minutes we assign roles and work to individuals. 
 ##### Demonstration
 ***
 * Being conducted as a live, PowerPoint based demonstration where we will aim to entice our audience with GIF animations and persuasive arguments.
 ##### Tool Use
 ***
+* [Project Board](https://github.com/CMPUT301F21T43/CMPUT-301-Project/projects/1)
 * This repo, and specifically the [Project Board](https://github.com/CMPUT301F21T43/CMPUT-301-Project/projects/1) and this Wiki, show our use of GitHub in tracking issues and managing tasks.
