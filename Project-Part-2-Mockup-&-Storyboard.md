@@ -35,7 +35,7 @@ GIF:
 
 #### Add Habit
 ![AddHabitPage](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/AddHabitPage.png)
- * **US 01.01.01** As a doer, I want to add a habit, giving it a brief title, reason, and date to start.
+ * **US 01.01.01** As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private.
  * **US 01.02.01** As a doer, I want a habit to have a plan for what days of the week it should regularly occur.
  * **US 01.06.01** As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.
 
@@ -44,7 +44,7 @@ GIF:
 #### Delete Habit
 ![Delete Habit](https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/DeleteHabit.png)
 
-* **US 01.05.01** As a doer, I want to delete a habit of mine.
+* **US 01.05.01** As a doer, I want to delete a habit of mine, and any corresponding habit events.
 
 ***
 
@@ -84,6 +84,8 @@ GIF:
 
 * **US 02.03.01** As a doer, I want a habit event to have an optional photograph to record what happened.
 
+* **US 02.03.02** As a doer, I want the photograph for a habit event to be taken with the camera within the app.
+
 * **US 02.05.01** As a doer, I want to edit the details of a habit event of mine.
 
 ***
@@ -91,7 +93,9 @@ GIF:
 #### Edit Map
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/EditMap.png" width="250"/>
 
-* **US 06.01.01** As a doer, I want to a habit event to have an optional location to record where it happened.
+* **US 06.01.01** As a doer, I want a habit event to have an optional location to record where it happened.
+
+* **US 06.01.02** As a doer, I want the location for a habit event to be specified using a map within the app.
 
 ***
 
@@ -112,21 +116,21 @@ GIF:
 #### View Friend's Profile
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/ViewFriendsProfile.png" width="250"/>
 
-* **US 05.03.01** As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
+* **US 05.03.01** As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
 
 ***
 
 #### Follow Authorization
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/FollowAuthorization.png" width="250"/>
 
-* **US 05.02.01** As a doer, I want to grant or deny another doer permission to follow all my habits.
+* **US 05.02.01** As a doer, I want to grant or deny another doer permission to follow all my public habits.
 
 ***
 
 #### Add Friends
 <img src="https://github.com/CMPUT301F21T43/CMPUT-301-Project/blob/main/Project%20part%202%20UI%20design/AddFriends.png" width="250"/>
 
-* **US 05.01.01** As a doer, I want to ask another doer to follow all their habits.
+* **US 05.01.01** As a doer, I want to ask another doer to follow all their public habits.
 
 ***
 
