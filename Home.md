@@ -34,13 +34,15 @@ This is our submission for the Project component of the Fall 2021 CMPUT301 cours
 * Using the JUnit testing framework for Java, our Model classes have near 100% statement coverage with no failed tests. This validate and provides confidence in this design.
 ##### Object-Oriented Design
 ***
-*[OOP Analysis](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/OOP%20Analysis)
+* [OOP Analysis](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/OOP%20Analysis)
 * Using a UML diagram and CRC cards, we model the entities, their attributes and the relationships between them all. In these documentations, we include details on key attributes and methods. Note that our backend employs the NoSQL database, Firestore. So since key constraints are not met, they are not necessarily highlighted in the UML diagram or CRC cards.
 ##### Product Backlog
 ***
+* [Product Backlog](https://github.com/CMPUT301F21T43/CMPUT-301-Project/tree/main/doc/Product%20Backlog)
 * We note the user stories that are completed at this checkpoint and the requirements, as appropriate.
 ##### User Interface Mockups and Storyboards
 ***
+* [User Interface Mockup and Screenshots](https://github.com/CMPUT301F21T43/CMPUT-301-Project/wiki/User-Interface-Mockup-and-Storyboard----Final-Checkpoint)
 * Using Figma as our UI mockup and storyboarding app, we designed a navigable wireframe which uses Android UI elements to closely match the UI of our application.
 * With the ability to navigate through the wireframe, we were able to first test potential implementations before realizing them in our app.
 ##### Sprint Planning and Reviews
